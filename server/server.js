@@ -2,9 +2,10 @@
 const express = require('express');
 const app = express();
 const port = 3000;
+const cors = require('cors');
 
 app.use('/', express.static('public'));
-
+app.use(cors());
 const budget = {
     myBudget: [
         {
